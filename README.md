@@ -15,18 +15,6 @@ Haseef sits in the meeting, answers when you call its name, and tells you what e
 
 <img src="assets/demo.png" alt="Demo video coming soon" width="85%">
 
-## 👀 What Haseef caught
-
-<img src="assets/caught.png" alt="Three catches. Launching at 85% when an earlier decision requires 90%. A test plan with 10 unanswerable questions when policy needs 24. One price quote for a 7,200 riyal yearly subscription that needs two." width="95%">
-
-<sub>From our test meetings. We planted the first two and nobody in the script points them out. The third, Haseef caught live when we asked.</sub>
-
-## 📊 How it did
-
-<img src="assets/numbers.png" alt="20 out of 20 live answers and silences right. 17.5 out of 18 on the report checklist. 5 people in a real Zoom call. 22 company and legal files." width="95%">
-
-<sub>One scripted 11-minute Zoom meeting, scored with our own answer key. The report scored 16 first, then 17.5 after we improved its instructions.</sub>
-
 ## ⚙️ How it works
 
 <img src="assets/how.png" alt="1. Joins the Zoom call. 2. Answers when called, from company files. 3. Reports, checking the meeting against policies. 4. Remembers approved decisions, coming next." width="95%">
