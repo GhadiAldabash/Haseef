@@ -1,0 +1,5 @@
+zoom-meeting-sdk
+websockets>=14
+python-docx
+python-dotenv
+numpy

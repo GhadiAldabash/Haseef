@@ -1,0 +1,25 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حصيف | مساعد الاجتماعات</title>
+<link rel="stylesheet" href="style.css">
+<main class="shell">
+<section id="home" data-state="idle" aria-labelledby="status">
+<div class="hero">
+<img src="logo.svg" alt="حصيف" class="brand">
+<div id="signal"><i></i><i></i><i></i><i></i><i></i></div>
+<div id="portrait"></div>
+<h1 id="status" aria-live="polite"></h1>
+</div>
+<div class="base">
+<p id="note"></p>
+<ol id="steps" aria-label="مراحل الاجتماع" hidden>
+<li><span><svg viewBox="0 0 24 24"><path d="M13 4h7v16h-7M4 12h11m-5-5 5 5-5 5"/></svg></span>الدخول</li>
+<li><span><svg viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg></span>الاجتماع</li>
+<li><span><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zM14 3v5h5M9 12h6m-6 4h4"/></svg></span>التقرير</li>
+</ol>
+<button class="primary" id="new">اجتماع جديد</button>
+<button class="link" id="latest" hidden>عرض التقرير</button>
+</div></section></main>
+<dialog id="panel" aria-labelledby="title"></dialog>
+<script src="app.js"></script></html>
